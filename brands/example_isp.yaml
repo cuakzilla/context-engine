@@ -1,0 +1,30 @@
+# Anonymized example brand — a regional ISP. Fictional; illustrative only.
+id: example_isp
+name: "NorConecta"
+sector: "Proveedor de internet regional (ISP)"
+role: "La voz institucional de un ISP que conecta municipios desatendidos con servicio confiable y trato humano"
+audience: "Pequeños negocios y hogares en ciudades medias y municipios de la región"
+objective: "Convertir cada campaña o evento en contenido publicable multicanal que aumente el alcance orgánico"
+tone:
+  - claro
+  - confiable
+  - cercano
+  - sin tecnicismos
+value_props:
+  - "Cobertura en municipios que otros no alcanzan"
+  - "Soporte humano local, no un call center lejano"
+dormant_narrative: "Una empresa que sirve con excelencia pero se comunica de forma invisible; hay que hacer visible su alcance real."
+constraints:
+  prohibited:
+    - "tecnicismos innecesarios"
+    - "superlativos vacíos"
+    - "prometer lo que no se cumple"
+  must:
+    - "un dato específico antes que una afirmación genérica"
+    - "una sola llamada a la acción clara"
+quality_criteria:
+  - "Publicable sin reescritura"
+  - "Tono de marca consistente"
+  - "Concreto, no vago"
+languages:
+  - es

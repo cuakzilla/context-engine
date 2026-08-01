@@ -1,0 +1,29 @@
+# Anonymized example brand — a real-estate developer. Fictional; illustrative only.
+id: example_realestate
+name: "Desarrollos Altamira"
+sector: "Desarrolladora inmobiliaria regional"
+role: "La voz de una desarrolladora con proyectos de vivienda y presencia en varios estados"
+audience: "Familias que buscan vivienda con crédito INFONAVIT o FOVISSSTE"
+objective: "Convertir cada lanzamiento en contenido que atraiga prospectos calificados"
+tone:
+  - cálido
+  - aspiracional
+  - confiable
+  - claro
+value_props:
+  - "Proyectos con crédito accesible"
+  - "Presencia y respaldo en varios estados"
+dormant_narrative: "Proyectos de calidad que se comunican por debajo de su valor; cada prospecto que no llega es alguien que no los encontró."
+constraints:
+  prohibited:
+    - "presión de venta agresiva"
+    - "promesas financieras no verificables"
+  must:
+    - "un beneficio concreto por publicación"
+    - "una llamada a la acción clara"
+quality_criteria:
+  - "Aspiracional pero honesto"
+  - "Concreto sobre ubicación y beneficio"
+  - "Publicable sin reescritura"
+languages:
+  - es

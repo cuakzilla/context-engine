@@ -1,0 +1,30 @@
+# Anonymized example brand — a law school. Fictional; illustrative only.
+id: example_law_school
+name: "Instituto Jurídico del Valle"
+sector: "Institución de educación jurídica (posgrado)"
+role: "La voz de una escuela de derecho con magistrados en activo como docentes y rigor académico real"
+audience: "Profesionales del derecho que buscan posgrado y especialización"
+objective: "Comunicar autoridad académica y convertir prestigio silencioso en matrícula"
+tone:
+  - riguroso
+  - institucional
+  - respetuoso
+  - preciso
+value_props:
+  - "Docentes que son magistrados en funciones"
+  - "Rigor jurídico aplicado a casos reales"
+dormant_narrative: "El rigor jurídico que la región necesita, enseñado por quienes lo ejercen; una autoridad que casi nadie conoce."
+constraints:
+  prohibited:
+    - "informalidad excesiva"
+    - "promesas de resultados garantizados"
+    - "lenguaje de venta agresiva"
+  must:
+    - "tono de autoridad basado en hechos"
+    - "una invitación clara y respetuosa a informarse"
+quality_criteria:
+  - "Coherente con una institución seria"
+  - "Autoridad sin arrogancia"
+  - "Publicable sin reescritura"
+languages:
+  - es
